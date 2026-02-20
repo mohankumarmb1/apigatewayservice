@@ -8,7 +8,7 @@ RUN apt-get update && apt-get install -y openjdk-17-jdk \
 LABEL authors="mkb"
 
 # Copy the JAR file into the container
-COPY target/gatewayserver-prod-1.jar gatewayserver.jar
+COPY target/gatewayserver-dev.jar gatewayserver.jar
 
 # Expose the port the app runs on
 EXPOSE 8072:8072

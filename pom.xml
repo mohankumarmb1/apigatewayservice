@@ -10,7 +10,7 @@
     </parent>
     <groupId>com.rs</groupId>
     <artifactId>gatewayserver</artifactId>
-    <version>prod-1</version>
+    <version>dev</version>
     <name>gatewayserver</name>
     <description>gatewayserver</description>
     <url/>
